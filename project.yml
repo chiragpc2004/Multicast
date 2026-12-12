@@ -1,0 +1,103 @@
+# XcodeGen spec. `make project` (or `xcodegen generate`) writes MultiCast.xcodeproj.
+name: MultiCast
+options:
+  bundleIdPrefix: app.multicast
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ARCHS: "$(ARCHS_STANDARD)"          # arm64 + x86_64 universal
+    ONLY_ACTIVE_ARCH[config=Debug]: YES
+    GCC_C_LANGUAGE_STANDARD: c11
+    CLANG_WARN_DOCUMENTATION_COMMENTS: NO
+    # Ad-hoc signing builds anywhere. For TCC permissions to stick across
+    # rebuilds, set DEVELOPMENT_TEAM (see README) so the signature is stable.
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  MultiCast:
+    type: application
+    platform: macOS
+    sources:
+      - path: MultiCast
+        excludes:
+          - "Resources/Info.plist"
+    info:
+      path: MultiCast/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: MultiCast
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        NSAudioCaptureUsageDescription: "MultiCast records system audio so it can play it on several speakers or headphones at once. Nothing is saved or sent anywhere."
+        NSMicrophoneUsageDescription: "MultiCast uses audio input only to capture system audio for playback on your selected devices."
+        NSBluetoothAlwaysUsageDescription: "MultiCast shows which of your audio devices are connected over Bluetooth."
+        NSScreenCaptureUsageDescription: "Only used by the ScreenCaptureKit capture method to receive system audio. Nothing on your screen is recorded."
+        NSHumanReadableCopyright: ""
+    entitlements:
+      path: MultiCast/Resources/MultiCast.entitlements
+      properties:
+        # Not sandboxed (see README → "Why not sandboxed").
+        com.apple.security.app-sandbox: false
+        # Required under the Hardened Runtime for any audio input, including process taps.
+        com.apple.security.device.audio-input: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.multicast.MultiCast
+        PRODUCT_NAME: MultiCast
+        SWIFT_OBJC_BRIDGING_HEADER: MultiCast/Core/MultiCast-Bridging-Header.h
+        HEADER_SEARCH_PATHS: "$(SRCROOT)/MultiCast/Core"
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: MultiCast/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        OTHER_CFLAGS: "-Wall -Wextra -Wno-unused-parameter"
+        # The C core must never be built without optimisation in Release.
+        GCC_OPTIMIZATION_LEVEL[config=Release]: "3"
+    dependencies:
+      - sdk: CoreAudio.framework
+      - sdk: AudioToolbox.framework
+      - sdk: AVFoundation.framework
+      - sdk: CoreMedia.framework
+      - sdk: ScreenCaptureKit.framework
+      - sdk: ServiceManagement.framework
+
+  MultiCastTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/MultiCastTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.multicast.MultiCastTests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_OBJC_BRIDGING_HEADER: Tests/MultiCastTests/Tests-Bridging-Header.h
+        HEADER_SEARCH_PATHS: "$(SRCROOT)/MultiCast/Core"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/MultiCast.app/Contents/MacOS/MultiCast"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+    dependencies:
+      - target: MultiCast
+
+schemes:
+  MultiCast:
+    build:
+      targets:
+        MultiCast: all
+        MultiCastTests: [test]
+    test:
+      targets:
+        - MultiCastTests
+      gatherCoverageData: true
+    run:
+      config: Debug
+    archive:
+      config: Release
