@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<defs><marker id="arrow-e76624" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e76624"/></marker><marker id="arrow-818cf8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#818cf8"/></marker><marker id="arrow-9198a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9198a1"/></marker><marker id="arrow-338ced" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#338ced"/></marker></defs>
+<rect width="1200" height="640" rx="18" fill="#0d1117"/>
+<rect x="24" y="24" width="1152" height="330" rx="16" fill="#2a1a0c" stroke="#9a4a10" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="44" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9198a1" text-anchor="start">REAL-TIME THREADS</text>
+<text x="214" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">plain C · lock-free · no allocation · no Swift · no logging</text>
+<rect x="48" y="140" width="170" height="110" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="133" y="178" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6edf3" text-anchor="middle">Capture IOProc</text>
+<text x="133" y="200" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">process tap (muted)</text>
+<text x="133" y="220" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">or SCK · test tone</text>
+<text x="133" y="240" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">stamps host time</text>
+<path d="M222 195 L268 195" fill="none" stroke="#9198a1" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-9198a1)"/>
+<rect x="272" y="140" width="150" height="110" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="347" y="184" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#e6edf3" text-anchor="middle">mc_fanout</text>
+<text x="347" y="206" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">RCU route table</text>
+<text x="347" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">same frames → all</text>
+<path d="M426 195 C448.0 195 448.0 132 470 132" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-338ced)"/>
+<rect x="474" y="92" width="138" height="80" rx="12" fill="#0d1117" stroke="#338ced" stroke-width="1.8"/>
+<text x="543" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">SPSC ring</text>
+<text x="543" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">per device</text>
+<path d="M614 132 L630 132" fill="none" stroke="#338ced" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-338ced)"/>
+<rect x="632" y="92" width="138" height="80" rx="12" fill="#0d1117" stroke="#338ced" stroke-width="1.8"/>
+<text x="701" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Resampler</text>
+<text x="701" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">Catmull-Rom</text>
+<path d="M772 132 L788 132" fill="none" stroke="#338ced" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-338ced)"/>
+<rect x="790" y="92" width="138" height="80" rx="12" fill="#0d1117" stroke="#338ced" stroke-width="1.8"/>
+<text x="859" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">PI drift loop</text>
+<text x="859" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">timestamp fill</text>
+<path d="M930 132 L946 132" fill="none" stroke="#338ced" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-338ced)"/>
+<rect x="948" y="92" width="138" height="80" rx="12" fill="#0d1117" stroke="#338ced" stroke-width="1.8"/>
+<text x="1017" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AUHAL</text>
+<text x="1017" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">HALOutput unit</text>
+<rect x="1094" y="104" width="70" height="56" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="1129" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#338ced" text-anchor="middle">A</text>
+<path d="M1088 132 L1090 132" fill="none" stroke="#338ced" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-338ced)"/>
+<path d="M426 195 C448.0 195 448.0 282 470 282" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-e76624)"/>
+<rect x="474" y="242" width="138" height="80" rx="12" fill="#0d1117" stroke="#e76624" stroke-width="1.8"/>
+<text x="543" y="278" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">SPSC ring</text>
+<text x="543" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">per device</text>
+<path d="M614 282 L630 282" fill="none" stroke="#e76624" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-e76624)"/>
+<rect x="632" y="242" width="138" height="80" rx="12" fill="#0d1117" stroke="#e76624" stroke-width="1.8"/>
+<text x="701" y="278" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Resampler</text>
+<text x="701" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">Catmull-Rom</text>
+<path d="M772 282 L788 282" fill="none" stroke="#e76624" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-e76624)"/>
+<rect x="790" y="242" width="138" height="80" rx="12" fill="#0d1117" stroke="#e76624" stroke-width="1.8"/>
+<text x="859" y="278" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">PI drift loop</text>
+<text x="859" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">timestamp fill</text>
+<path d="M930 282 L946 282" fill="none" stroke="#e76624" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-e76624)"/>
+<rect x="948" y="242" width="138" height="80" rx="12" fill="#0d1117" stroke="#e76624" stroke-width="1.8"/>
+<text x="1017" y="278" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AUHAL</text>
+<text x="1017" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">HALOutput unit</text>
+<rect x="1094" y="254" width="70" height="56" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="1129" y="288" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e76624" text-anchor="middle">B</text>
+<path d="M1088 282 L1090 282" fill="none" stroke="#e76624" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-e76624)"/>
+<text x="860" y="340" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">one lane per device · add as many as macOS allows</text>
+<path d="M600 430 L600 362" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#arrow-818cf8)"/>
+<text x="612" y="404" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#818cf8" text-anchor="start">atomics only: gain · target latency · route swaps · stats (seqlock)</text>
+<rect x="24" y="440" width="1152" height="176" rx="16" fill="#0c2233" stroke="#1f6f99" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="44" y="470" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9198a1" text-anchor="start">MAIN ACTOR</text>
+<text x="146" y="470" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">Swift · SwiftUI · setup, monitoring, recovery</text>
+<rect x="44" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="132" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AppModel</text>
+<text x="132" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">start/stop · retries</text>
+<rect x="232" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="320" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AudioDeviceService</text>
+<text x="320" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">HAL listeners</text>
+<rect x="420" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="508" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AudioEngine</text>
+<text x="508" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">outputs · routes</text>
+<rect x="608" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="696" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">SyncController</text>
+<text x="696" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">alignment · health</text>
+<rect x="796" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="884" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">CaptureService</text>
+<text x="884" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">tap · SCK · tone</text>
+<rect x="984" y="496" width="176" height="92" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="1072" y="536" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Recovery</text>
+<text x="1072" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">restore output</text>
+</svg>

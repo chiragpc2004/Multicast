@@ -1,0 +1,7 @@
+build/
+MultiCast.xcodeproj/
+Tests/Core/out/
+Tests/Core/test_core*
+Tests/Core/sim_two_clocks
+.DS_Store
+xcuserdata/

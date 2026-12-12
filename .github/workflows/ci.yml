@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  core:
+    name: Real-time core (unit tests, sanitizers, simulation)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests + two-clock simulation
+        run: make core-test
+      - name: ASan / UBSan / TSan
+        run: |
+          # Newer runner kernels randomise mmap too widely for ThreadSanitizer.
+          sudo sysctl -w vm.mmap_rnd_bits=28
+          make core-sanitize
+
+  app:
+    name: macOS app (universal build)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Build
+        run: make build

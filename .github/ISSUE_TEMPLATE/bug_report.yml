@@ -1,0 +1,43 @@
+name: Bug report
+description: Something isn't working as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you hear or see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Tick AirPods Pro and JBL Flip 6\n2. Press Play\n3. …"
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: Audio devices
+      placeholder: "AirPods Pro (2nd gen), JBL Flip 6"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: "macOS 15.2, MacBook Pro M3"
+    validations:
+      required: true
+  - type: dropdown
+    id: method
+    attributes:
+      label: Capture method (Settings › Audio)
+      options: [Automatic, Core Audio tap, ScreenCaptureKit, System Multi-Output]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Run `log stream --predicate 'subsystem == \"app.multicast.MultiCast\"' --level info`, reproduce, and paste the output."
+      render: text
